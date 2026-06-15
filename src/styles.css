@@ -1,0 +1,14 @@
+body{
+    margin: 0px;
+    background-image: url("./25800416_7128310.jpg");
+    background-size: contain;
+    background-attachment: fixed;
+}
+#logo{
+    height: 10em;
+    width: auto;
+    /* background-color: beige; */
+}
+#nav{
+    background-color: #9FCBAE;
+}

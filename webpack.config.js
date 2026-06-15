@@ -1,18 +1,18 @@
-const path = require("path");
-const HtmlWebpackPlugin = require("html-webpack-plugin");
+import path from "node:path";
+import HtmlWebpackPlugin from "html-webpack-plugin";
 
-module.exports = {
+export default {
     mode: "development",
     entry: "./src/index.js",
     output: {
         filename: "main.js",
-        path: path.resolve(__dirname, "dist"),
+        path: path.resolve(import.meta.dirname, "dist"),
         clean: true,
     },
     devtool: "eval-source-map",
-    devServer: {
-        watchFiles: ["./src/template.html"],
-    },
+  devServer: {
+    watchFiles: ["./src/template.html"],
+  },
     plugins: [
         new HtmlWebpackPlugin({
             template: "./src/template.html",
@@ -26,7 +26,7 @@ module.exports = {
             },
             {
                 test: /\.html$/i,
-                loader: "html-loader",
+                use: ["html-loader"],
             },
             {
                 test: /\.(png|svg|jpg|jpeg|gif)$/i,
