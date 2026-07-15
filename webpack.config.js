@@ -10,9 +10,9 @@ export default {
         clean: true,
     },
     devtool: "eval-source-map",
-  devServer: {
-    watchFiles: ["./src/template.html"],
-  },
+    devServer: {
+        watchFiles: ["./src/template.html"],
+    },
     plugins: [
         new HtmlWebpackPlugin({
             template: "./src/template.html",
