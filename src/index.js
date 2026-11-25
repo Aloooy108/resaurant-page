@@ -18,12 +18,14 @@ header.prepend(logo)
 const headerMenu= document.getElementById("header-menu")
 const headerMenuStyle=headerMenu.style
 headerMenuStyle.display='flex'
-headerMenuStyle.justifyContent='space-evenly'
+headerMenuStyle.justifyContent='center'
 headerMenuStyle.width='100%'
+headerMenuStyle.gap='3em'
 headerMenuStyle.color='rgb(209, 209, 209)'
 headerMenuStyle.fontSize='1.4em'
 headerMenuStyle.marginTop='0.1%'
 headerMenuStyle.marginBottom='0.5%'
+
 
 //
 
