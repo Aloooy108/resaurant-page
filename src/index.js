@@ -35,4 +35,5 @@ import{fixedBackground}from "./background.js" //import background function
 import bg from "./pexels-roman-odintsov-4869435.jpg"// import background image
 fixedBackground(bg)
 //
-
+import { hero } from "./home.js";
+document.getElementById('centerPanel').appendChild(hero)
