@@ -15,7 +15,7 @@ headerStyle.background=`linear-gradient(rgba(0,0,0,0.45), rgba(0, 0, 0, 0.45))`
 header.prepend(logo)
 
 //
-const headerMenu= document.getElementById("header-menu")
+const headerMenu= document.getElementById("header-nav")
 const headerMenuStyle=headerMenu.style
 headerMenuStyle.display='flex'
 headerMenuStyle.justifyContent='center'
@@ -32,9 +32,4 @@ headerMenuStyle.marginBottom='0.5%'
 import{fixedBackground}from "./background.js" //import background function 
 import bg from "./pexels-roman-odintsov-4869435.jpg"// import background image
 fixedBackground(bg)
-// document.getElementById('123').style.backgroundColor='rgba(0, 0, 0, 0.323)'
-// branch test
-//
-const navButton=document.getElementsByClassName("navButton")
-const navButtonStyle=navButton.style
-navButtonStyle
+
